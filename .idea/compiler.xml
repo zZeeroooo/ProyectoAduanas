@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Annotation profile for AduanasFronterizas" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar" />
+        </processorPath>
+        <module name="automovil" />
+        <module name="multas" />
+        <module name="Documentos" />
+        <module name="ps-mensajeria" />
+        <module name="login (1)" />
+        <module name="Reporte" />
+        <module name="inspecciones" />
+        <module name="AduanasFronterizas" />
+        <module name="ps-alimentos" />
+        <module name="login" />
+        <module name="ProdRet" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="AduanasFronterizas" options="-parameters" />
+      <module name="Documentos" options="-parameters" />
+      <module name="ProdRet" options="-parameters" />
+      <module name="Reporte" options="-parameters" />
+      <module name="automovil" options="-parameters" />
+      <module name="inspecciones" options="-parameters" />
+      <module name="login" options="-parameters" />
+      <module name="login (1)" options="-parameters" />
+      <module name="multas" options="-parameters" />
+      <module name="ps-alimentos" options="-parameters" />
+      <module name="ps-mensajeria" options="-parameters" />
+    </option>
+  </component>
+</project>

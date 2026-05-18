@@ -1,0 +1,17 @@
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Revisión técnica', 'Revisión técnica anual del vehículo', 1);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Permiso de circulación', 'Documento de permiso vehicular vigente', 2);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Seguro obligatorio', 'SOAP correspondiente al año actual', 3);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Mantención general', 'Mantención preventiva realizada', 4);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Cambio de aceite', 'Registro de cambio de aceite y filtros', 5);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Revisión de frenos', 'Chequeo completo del sistema de frenos', 6);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Inspección mecánica', 'Inspección mecánica semestral', 7);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Alineación y balanceo', 'Servicio de alineación realizado', 8);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Revisión eléctrica', 'Chequeo del sistema eléctrico', 9);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Cambio de neumáticos', 'Reemplazo de neumáticos delanteros', 10);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Control de emisiones', 'Prueba de gases y emisiones', 11);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Limpieza interior', 'Servicio de limpieza completa', 12);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Revisión suspensión', 'Evaluación del sistema de suspensión', 13);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Diagnóstico electrónico', 'Escaneo computacional del vehículo', 14);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Historial de servicio', 'Registro histórico de mantenciones', 15);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Seguro obligatorio', 'Seguro obligatorio SOAP vigente', 16);
+INSERT INTO documentos (titulo, descripcion, auto_id) VALUES ('Permiso de circulación', 'Permiso de circulación año en curso', 17);

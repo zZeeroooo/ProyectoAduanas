@@ -1,0 +1,1 @@
+INSERT INTO prodret (id_alimento, prod_ret, mot_ret) VALUES (1, 'Producto retirado del mercado', 'Contaminación detectada');

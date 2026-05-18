@@ -1,0 +1,17 @@
+INSERT INTO auto (patente, marca , modelo, color) VALUES ('KSU9274', 'Toyota', 'Hilux', 'Gris');
+INSERT INTO auto (patente, marca , modelo, color) VALUES ('PRH9734', 'Honda', 'Civic', 'Negro');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('JDF4821', 'Chevrolet', 'Spark', 'Blanco');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('PLX7319', 'Hyundai', 'Accent', 'Rojo');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('MNB6542', 'Kia', 'Sportage', 'Negro');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('TRQ9183', 'Nissan', 'Versa', 'Azul');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('VGH2048', 'Mazda', 'CX-5', 'Plata');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('XCD5731', 'Ford', 'Ranger', 'Blanco');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('LKP8462', 'Volkswagen', 'Gol', 'Gris');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('BTR3905', 'Peugeot', '208', 'Rojo');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('QWE1287', 'Suzuki', 'Swift', 'Azul');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('ZMX7741', 'Renault', 'Duster', 'Negro');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('HJK6629', 'Toyota', 'Corolla', 'Blanco');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('NVC1154', 'Honda', 'Civic', 'Plata');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('RTY3378', 'Mitsubishi', 'L200', 'Gris');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('UOP5591', 'Subaru', 'Forester', 'Verde');
+INSERT INTO auto (patente, marca, modelo, color) VALUES ('IKL8843', 'Jeep', 'Compass', 'Negro');

@@ -1,0 +1,2 @@
+INSERT INTO alimentos(nombre, tipo, cantidad, unidad_medida, pais_origen, fecha_ingreso, estado)VALUES('Manzanas', 'Fruta', 500, 'KG', 'Argentina', '2026-05-01', 'APROBADO'),('Carne Humana', 'Carnes', 1000, 'KG', 'Brasil', '2026-05-02', 'EN REVISION'),
+('Leche', 'Lacteos', 200, 'CAJAS', 'Chile', '2026-05-03', 'APROBADO');

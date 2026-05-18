@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/multas/multas/multas/pom.xml" />
+        <option value="$PROJECT_DIR$/automovil2/automovil/automovil-20260511T210834Z-3-001/automovil/automovil/pom.xml" />
+        <option value="$PROJECT_DIR$/ProdRet (2)/ProdRet/ProdRet/pom.xml" />
+        <option value="$PROJECT_DIR$/Reporte (2)/Reporte/Reporte/pom.xml" />
+        <option value="$PROJECT_DIR$/inspecciones/inspecciones/inspecciones/inspecciones/pom.xml" />
+        <option value="$PROJECT_DIR$/ps-login (2)/ps-login/login/login/pom.xml" />
+        <option value="$PROJECT_DIR$/Documentos (2)/Documentos/Documentos/pom.xml" />
+        <option value="$PROJECT_DIR$/ps-register (3)/ps-register (2)/login/login/pom.xml" />
+        <option value="$PROJECT_DIR$/ps-alimentos (2)/ps-alimentos (2)/ps-alimentos/ps-alimentos/pom.xml" />
+        <option value="$PROJECT_DIR$/ps-mensajería (3)/ps-mensajería (2)/ps-mensajería/pom.xml" />
+        <option value="$PROJECT_DIR$/AduanasFronterizas (2)/AduanasFronterizas/AduanasFronterizas/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
